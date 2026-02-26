@@ -1,6 +1,6 @@
 {
   "name": "@detonator/microphone",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Microphone module for Detonator.",
   "repository": {
     "type": "git",
